@@ -1190,7 +1190,9 @@ struct OnThisWeekRow: View {
                 }
             }
             .padding(.horizontal, 4)
+            .scrollTargetLayout()
         }
+        .scrollTargetBehavior(.viewAligned)
     }
 }
 
@@ -1227,7 +1229,9 @@ struct MonthTileRow: View {
                 }
             }
             .padding(.horizontal, 4)
+            .scrollTargetLayout()
         }
+        .scrollTargetBehavior(.viewAligned)
     }
 
     private func shortName(for month: Int) -> String {
@@ -1295,8 +1299,11 @@ struct UtilitiesRow: View {
                         .overlay(RoundedRectangle(cornerRadius: 24).stroke(Color.ssStroke, lineWidth: 1))
                     }.buttonStyle(.plain)
                 }
-            }.padding(.horizontal, 4)
+            }
+            .padding(.horizontal, 4)
+            .scrollTargetLayout()
         }
+        .scrollTargetBehavior(.viewAligned)
     }
 }
 
